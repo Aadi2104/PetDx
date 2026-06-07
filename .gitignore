@@ -1,0 +1,27 @@
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Generated prediction outputs
+backend/static/*.jpg
+backend/static/*.png
+
+# Uploaded test images
+backend/uploads/*.jpg
+backend/uploads/*.png
